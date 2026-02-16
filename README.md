@@ -40,7 +40,7 @@ Or alternatively you can download Cloud SDK
 2. Copy the pretrained model using the following commands:
 
 ```
-gsutil -m cp -r gs://graph_distillation/ckpt .
+gcloud storage cp --recursive gs://graph_distillation/ckpt .
 ```
 
 
